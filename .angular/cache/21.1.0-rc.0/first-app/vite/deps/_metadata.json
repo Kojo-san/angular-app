@@ -1,0 +1,31 @@
+{
+  "hash": "eaa827c4",
+  "configHash": "153e98a7",
+  "lockfileHash": "37e1f7fc",
+  "browserHash": "cffb5923",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "37433402",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "ed391eca",
+      "needsInterop": false
+    },
+    "zone.js": {
+      "src": "../../../../../../node_modules/zone.js/fesm2015/zone.js",
+      "file": "zone__js.js",
+      "fileHash": "7d690961",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-ORBB53FB": {
+      "file": "chunk-ORBB53FB.js"
+    }
+  }
+}
